@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="src/Scrooge.API/Scrooge.API.csproj" />
+  <Project Path="src/Scrooge.Application/Scrooge.Application.csproj" />
+  <Project Path="src/Scrooge.Domain/Scrooge.Domain.csproj" />
+  <Project Path="src/Scrooge.Infrastructure/Scrooge.Infrastructure.csproj" />
+</Solution>
